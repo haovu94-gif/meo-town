@@ -359,7 +359,7 @@ let PREV=null,TAB="hat";
 const TALK=["Hi {k}! I love you!","Meow! Let's play!","I'm so happy today!","Tap a house! Let's go!","Look! The sun is yellow!","I like fish! Yummy!"];
 const PRAISE=["Yay!","Great job!","Wow!","Super!","You got it!","Good job!"];
 const ROUND=8;
-const TEST_MODE=true; // chế độ thử: mở tất cả khu + cấp 2. Đổi thành false trước khi cho bé dùng thật
+const TEST_MODE=false; // chế độ thử: mở tất cả khu + cấp 2. Đổi thành false trước khi cho bé dùng thật
 const $=s=>document.querySelector(s);
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const pick=a=>a[Math.floor(Math.random()*a.length)];
